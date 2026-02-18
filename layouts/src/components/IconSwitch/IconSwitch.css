@@ -1,0 +1,10 @@
+.icon-switch {
+  display: flex;
+  justify-content: flex-end;
+  cursor: pointer;
+  margin-bottom: 20px;
+}
+
+.material-icons {
+  font-size: 40px;
+}

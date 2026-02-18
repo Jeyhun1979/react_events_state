@@ -1,0 +1,28 @@
+.shop-item {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  justify-content: space-between; 
+  gap: 150px;
+  margin-bottom: 5px;
+}
+
+.shop-item__img {
+    width: 200px;
+    height: 120px;
+    object-fit: cover;
+}
+
+.product-price__item {
+    font-size: 20px;
+    font-weight: bold;
+    color: red
+}
+
+.shop-item button {
+    color: red;
+    border-radius: 50px;
+}

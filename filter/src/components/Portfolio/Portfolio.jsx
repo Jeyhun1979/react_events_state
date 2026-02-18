@@ -1,4 +1,4 @@
-import  React, { Component } from "react";
+import { Component } from "react";
 import projects from "../../projects";
 import ProjectList from "../ProjectList/ProjectList";
 import Toolbar from "../Toolbar/Toolbar";
